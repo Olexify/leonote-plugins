@@ -1,4 +1,379 @@
 {
-  "updated": "2026-11-14",
-  "plugins": []
+  "updated": "2026-12-12",
+  "plugins": [
+    {
+      "id": "writing-stats",
+      "name": "Writing stats",
+      "author": "Olexify",
+      "description": "A side panel with how much you have written: words, reading time and your longest notes.",
+      "repo": "Olexify/leonote-olexify-plugins",
+      "version": "1.0.0",
+      "zip": "https://github.com/Olexify/leonote-olexify-plugins/releases/download/writing-stats-v1.0.0/writing-stats-1.0.0.zip",
+      "sha256": "7873a698cb39ffce0811d27e5e8d8bd048c8673f87d2ddd032fc9c25694a6c54",
+      "permissions": [
+        "commands",
+        "panel",
+        "notes.read"
+      ],
+      "verified": {
+        "version": "1.0.0",
+        "sha256": "7873a698cb39ffce0811d27e5e8d8bd048c8673f87d2ddd032fc9c25694a6c54"
+      },
+      "stars": 0
+    },
+    {
+      "id": "tag-cloud",
+      "name": "Tag cloud",
+      "author": "Olexify",
+      "description": "A side panel with every #tag in your notes, sized by how often you use it.",
+      "repo": "Olexify/leonote-olexify-plugins",
+      "version": "1.0.0",
+      "zip": "https://github.com/Olexify/leonote-olexify-plugins/releases/download/tag-cloud-v1.0.0/tag-cloud-1.0.0.zip",
+      "sha256": "3b6969cd0accbe1eb6438341682c88b18755d293757e0986946fd23300224664",
+      "permissions": [
+        "commands",
+        "panel",
+        "notes.read"
+      ],
+      "verified": {
+        "version": "1.0.0",
+        "sha256": "3b6969cd0accbe1eb6438341682c88b18755d293757e0986946fd23300224664"
+      },
+      "stars": 0
+    },
+    {
+      "id": "quick-capture",
+      "name": "Quick capture",
+      "author": "Olexify",
+      "description": "A side panel with one box: type a thought, press Enter, and it lands at the end of your Inbox note with the time.",
+      "repo": "Olexify/leonote-olexify-plugins",
+      "version": "1.0.0",
+      "zip": "https://github.com/Olexify/leonote-olexify-plugins/releases/download/quick-capture-v1.0.0/quick-capture-1.0.0.zip",
+      "sha256": "3a22e89c631452366f51c271101c18dafb5ac4581a097c32aa873c3dc2aa7c56",
+      "permissions": [
+        "commands",
+        "panel",
+        "notes.write"
+      ],
+      "verified": {
+        "version": "1.0.0",
+        "sha256": "3a22e89c631452366f51c271101c18dafb5ac4581a097c32aa873c3dc2aa7c56"
+      },
+      "stars": 0
+    },
+    {
+      "id": "link-checker",
+      "name": "Link checker",
+      "author": "Olexify",
+      "description": "A side panel with [[links]] that lead nowhere, and notes no other note links to.",
+      "repo": "Olexify/leonote-olexify-plugins",
+      "version": "1.0.0",
+      "zip": "https://github.com/Olexify/leonote-olexify-plugins/releases/download/link-checker-v1.0.0/link-checker-1.0.0.zip",
+      "sha256": "d15e232e68b2e77e8fcb9494d6caba29e25332f1a302d1742a42e898d199f9fa",
+      "permissions": [
+        "commands",
+        "panel",
+        "notes.read"
+      ],
+      "verified": {
+        "version": "1.0.0",
+        "sha256": "d15e232e68b2e77e8fcb9494d6caba29e25332f1a302d1742a42e898d199f9fa"
+      },
+      "stars": 0
+    },
+    {
+      "id": "open-checkboxes",
+      "name": "Open checkboxes",
+      "author": "Olexify",
+      "description": "A side panel with every unticked - [ ] line in your notes, note by note, so a forgotten one turns up.",
+      "repo": "Olexify/leonote-olexify-plugins",
+      "version": "1.0.0",
+      "zip": "https://github.com/Olexify/leonote-olexify-plugins/releases/download/open-checkboxes-v1.0.0/open-checkboxes-1.0.0.zip",
+      "sha256": "4cccf17b0a7ab0e4b2e8db746c71bb5f7e83281682bc4b6b7a88e19cc87af0bf",
+      "permissions": [
+        "commands",
+        "panel",
+        "notes.read"
+      ],
+      "verified": {
+        "version": "1.0.0",
+        "sha256": "4cccf17b0a7ab0e4b2e8db746c71bb5f7e83281682bc4b6b7a88e19cc87af0bf"
+      },
+      "stars": 0
+    },
+    {
+      "id": "recent-notes",
+      "name": "Recently changed",
+      "author": "Olexify",
+      "description": "A side panel with the notes you changed today, this week and this month.",
+      "repo": "Olexify/leonote-olexify-plugins",
+      "version": "1.0.0",
+      "zip": "https://github.com/Olexify/leonote-olexify-plugins/releases/download/recent-notes-v1.0.0/recent-notes-1.0.0.zip",
+      "sha256": "536d3118ec18d021c57cd45a9d34ad9eb767b862487031562e1ed96defefa813",
+      "permissions": [
+        "commands",
+        "panel",
+        "notes.read"
+      ],
+      "verified": {
+        "version": "1.0.0",
+        "sha256": "536d3118ec18d021c57cd45a9d34ad9eb767b862487031562e1ed96defefa813"
+      },
+      "stars": 0
+    }
+  ],
+  "themes": [
+    {
+      "id": "olexify-forest",
+      "name": "Forest",
+      "author": "Olexify",
+      "version": "1.0.0",
+      "description": "Deep greens and moss, a calm green accent.",
+      "dark": {
+        "bg": "#0f1511",
+        "bg-2": "#0b100d",
+        "surface": "#141c17",
+        "surface-2": "#1a241e",
+        "text": "#e3ece5",
+        "text-2": "#b3c2b7",
+        "text-3": "#80917f",
+        "text-4": "#748377",
+        "accent": "#6fcf8f",
+        "accent-fg": "#0b160f",
+        "toast-bg": "#1f2a23"
+      },
+      "light": {
+        "bg": "#f6faf6",
+        "bg-2": "#edf4ee",
+        "surface": "#ffffff",
+        "surface-2": "#eef5ef",
+        "text": "#1b2a1f",
+        "text-2": "#3d5143",
+        "text-3": "#5a6c5e",
+        "text-4": "#657468",
+        "accent": "#2f8a4f",
+        "accent-fg": "#ffffff"
+      }
+    },
+    {
+      "id": "olexify-ocean",
+      "name": "Ocean",
+      "author": "Olexify",
+      "version": "1.0.0",
+      "description": "Night-sea blues with a bright cyan accent.",
+      "dark": {
+        "bg": "#0c1220",
+        "bg-2": "#090e19",
+        "surface": "#111a2b",
+        "surface-2": "#172238",
+        "text": "#e2eaf7",
+        "text-2": "#aebbd2",
+        "text-3": "#7b8aa4",
+        "text-4": "#737f94",
+        "accent": "#4cc3f0",
+        "accent-fg": "#06141c",
+        "toast-bg": "#1a2740"
+      },
+      "light": {
+        "bg": "#f5f9fd",
+        "bg-2": "#eaf2fa",
+        "surface": "#ffffff",
+        "surface-2": "#ebf3fb",
+        "text": "#14233a",
+        "text-2": "#38506e",
+        "text-3": "#55697f",
+        "text-4": "#637286",
+        "accent": "#1a7fc0",
+        "accent-fg": "#ffffff"
+      }
+    },
+    {
+      "id": "olexify-rose",
+      "name": "Rose",
+      "author": "Olexify",
+      "version": "1.0.0",
+      "description": "Soft plum and rose, a warm pink accent.",
+      "dark": {
+        "bg": "#171116",
+        "bg-2": "#120d11",
+        "surface": "#1e161c",
+        "surface-2": "#261c24",
+        "text": "#f2e6ee",
+        "text-2": "#c9b4c2",
+        "text-3": "#9a8292",
+        "text-4": "#8b7a85",
+        "accent": "#f08cb4",
+        "accent-fg": "#1c0a12",
+        "toast-bg": "#2c2029"
+      },
+      "light": {
+        "bg": "#fdf7fa",
+        "bg-2": "#f8edf2",
+        "surface": "#ffffff",
+        "surface-2": "#f9eef3",
+        "text": "#2e1a25",
+        "text-2": "#5a3f4e",
+        "text-3": "#78616d",
+        "text-4": "#7f6c76",
+        "accent": "#c2477a",
+        "accent-fg": "#ffffff"
+      }
+    },
+    {
+      "id": "olexify-paper",
+      "name": "Paper",
+      "author": "Olexify",
+      "version": "1.0.0",
+      "description": "Warm off-white paper and ink, for long reading in daylight. Light only.",
+      "light": {
+        "bg": "#f7f3ea",
+        "bg-2": "#efe9dc",
+        "surface": "#fbf8f1",
+        "surface-2": "#f1ebdf",
+        "text": "#2b2620",
+        "text-2": "#544c41",
+        "text-3": "#6c6357",
+        "text-4": "#756d62",
+        "accent": "#a5622a",
+        "accent-fg": "#ffffff",
+        "toast-bg": "#3a342c"
+      }
+    },
+    {
+      "id": "olexify-midnight",
+      "name": "Midnight",
+      "author": "Olexify",
+      "version": "1.0.0",
+      "description": "Near-black with a violet accent, for late nights and OLED screens. Dark only.",
+      "dark": {
+        "bg": "#050507",
+        "bg-2": "#000000",
+        "surface": "#0b0b0f",
+        "surface-2": "#121218",
+        "text": "#e6e4f0",
+        "text-2": "#aeabbf",
+        "text-3": "#838094",
+        "text-4": "#7a7885",
+        "accent": "#a78bfa",
+        "accent-fg": "#100a1f",
+        "toast-bg": "#17161e"
+      }
+    },
+    {
+      "id": "olexify-sunset",
+      "name": "Sunset",
+      "author": "Olexify",
+      "version": "1.0.0",
+      "description": "Plum-dark evenings and a warm coral accent.",
+      "dark": {
+        "bg": "#17111a",
+        "bg-2": "#120d14",
+        "surface": "#1e1622",
+        "surface-2": "#261c2b",
+        "text": "#efe4ec",
+        "text-2": "#c7b6c2",
+        "text-3": "#998a96",
+        "text-4": "#91838e",
+        "accent": "#ff8a6b",
+        "accent-fg": "#1d0d08",
+        "toast-bg": "#2c2130"
+      },
+      "light": {
+        "bg": "#fdf6f3",
+        "bg-2": "#f8ece7",
+        "surface": "#ffffff",
+        "surface-2": "#f9eeea",
+        "text": "#2d1d24",
+        "text-2": "#4f3a43",
+        "text-3": "#6b5560",
+        "text-4": "#735e68",
+        "accent": "#c4482c",
+        "accent-fg": "#ffffff"
+      }
+    },
+    {
+      "id": "olexify-lavender",
+      "name": "Lavender",
+      "author": "Olexify",
+      "version": "1.0.0",
+      "description": "Soft violet greys and a lavender accent, easy on tired eyes.",
+      "dark": {
+        "bg": "#131220",
+        "bg-2": "#0e0d18",
+        "surface": "#1a1828",
+        "surface-2": "#221f33",
+        "text": "#e8e5f5",
+        "text-2": "#bbb6d4",
+        "text-3": "#8f8aa8",
+        "text-4": "#8a85a1",
+        "accent": "#b9a4ff",
+        "accent-fg": "#150e2c",
+        "toast-bg": "#26233a"
+      },
+      "light": {
+        "bg": "#f7f5fc",
+        "bg-2": "#efecf8",
+        "surface": "#ffffff",
+        "surface-2": "#f1eefa",
+        "text": "#221d36",
+        "text-2": "#453f5e",
+        "text-3": "#5f5878",
+        "text-4": "#686180",
+        "accent": "#6a4fd0",
+        "accent-fg": "#ffffff"
+      }
+    },
+    {
+      "id": "olexify-frost",
+      "name": "Frost",
+      "author": "Olexify",
+      "version": "1.0.0",
+      "description": "Cool slate blues and an icy accent, clean and quiet.",
+      "dark": {
+        "bg": "#10151c",
+        "bg-2": "#0c1016",
+        "surface": "#161d26",
+        "surface-2": "#1d2631",
+        "text": "#e3eaf2",
+        "text-2": "#b2bfcd",
+        "text-3": "#8394a6",
+        "text-4": "#7f8f9f",
+        "accent": "#7cc4e8",
+        "accent-fg": "#06141c",
+        "toast-bg": "#212b37"
+      },
+      "light": {
+        "bg": "#f4f7fa",
+        "bg-2": "#eaeff4",
+        "surface": "#ffffff",
+        "surface-2": "#edf2f7",
+        "text": "#18222d",
+        "text-2": "#3a4856",
+        "text-3": "#556473",
+        "text-4": "#5f6e7c",
+        "accent": "#1f6f9a",
+        "accent-fg": "#ffffff"
+      }
+    },
+    {
+      "id": "olexify-coffee",
+      "name": "Coffee",
+      "author": "Olexify",
+      "version": "1.0.0",
+      "description": "Dark roast browns with a caramel accent, warm for late work. Dark only.",
+      "dark": {
+        "bg": "#16110d",
+        "bg-2": "#110d0a",
+        "surface": "#1d1612",
+        "surface-2": "#261d17",
+        "text": "#f0e6dc",
+        "text-2": "#c9b8a8",
+        "text-3": "#9c8b7c",
+        "text-4": "#938475",
+        "accent": "#d9a066",
+        "accent-fg": "#1c1006",
+        "toast-bg": "#2d231c"
+      }
+    }
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "plugins": [
     {
       "id": "writing-stats",
@@ -127,7 +127,7 @@
       "id": "olexify-forest",
       "name": "Forest",
       "author": "Olexify",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Deep greens and moss, a calm green accent.",
       "dark": {
         "bg": "#0f1511",
@@ -151,7 +151,7 @@
         "text-2": "#3d5143",
         "text-3": "#5a6c5e",
         "text-4": "#657468",
-        "accent": "#2f8a4f",
+        "accent": "#2d844b",
         "accent-fg": "#ffffff"
       }
     },
@@ -159,7 +159,7 @@
       "id": "olexify-ocean",
       "name": "Ocean",
       "author": "Olexify",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Night-sea blues with a bright cyan accent.",
       "dark": {
         "bg": "#0c1220",
@@ -183,7 +183,7 @@
         "text-2": "#38506e",
         "text-3": "#55697f",
         "text-4": "#637286",
-        "accent": "#1a7fc0",
+        "accent": "#1879b8",
         "accent-fg": "#ffffff"
       }
     },

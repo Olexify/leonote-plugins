@@ -20,8 +20,11 @@ The row:
 
 - `zip` is a file of that repository's own GitHub release, with `plugin.json` at its top or in one folder.
 - `sha256` is that file's SHA-256. `id`, `version` and `permissions` match its `plugin.json`.
-- `stars` is the repository's GitHub stars on the day the list's maintainer last counted them. The list's top-level
-  `"updated": "YYYY-MM-DD"` names that day, and Leonote shows the stars "as of" it.
+- `stars` is the repository's GitHub stars, counted once a day by this repository's own GitHub Action. The list's
+  top-level `"updated": "YYYY-MM-DD"` names the day of the last change, and Leonote shows the stars "as of" it.
+- `pictures` (optional) is up to three links to pictures in the repository itself, such as a screenshot:
+  `https://raw.githubusercontent.com/<repo>/...`. Leonote fetches them only when someone clicks "Show pictures" on the
+  card; a link anywhere else is left out.
 - `verified` is `null`, or `{ "version": ..., "sha256": ... }`.
   Verified: the list's maintainer read the code of this exact version and file for network use it does not declare, and nothing else. Not a security audit, and no guarantee.
   A new version or file is "Not verified" until read again; while an earlier version of the same plugin was verified,

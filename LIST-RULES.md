@@ -31,6 +31,19 @@ The row:
   Leonote shows it as "Verified before" (that version was read, this one not yet). Verification is never paid for, in money or
   anything else. A plugin by the list's maintainer says so in its description.
 
+## Community and the block list
+
+A plugin does not have to be here. A coming version of Leonote (after 1.1.2) has a Community tab in the store: public repositories with the topic `leonote-plugin`,
+straight from GitHub's search and marked "Unchecked". The list's top-level `"blocked"` names what Leonote does not show
+or install, from Community or any added list: `"owner/repo"` for one repository, `"owner"` for all of someone's:
+
+```json
+"blocked": ["someone/bad-plugin", "someone-else"]
+```
+
+A block is for a plugin that breaks rules 3, 5, 6 or 7 above or harms people. It does not remove a plugin someone already
+has. Leonote 1.1.2 and earlier do not read it.
+
 ## Themes
 
 A theme is a row in the list's top-level `"themes"` array: `id` (lower-case letters, numbers and `-`), `name`, `author`,

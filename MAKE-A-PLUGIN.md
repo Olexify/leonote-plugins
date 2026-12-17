@@ -88,6 +88,10 @@ limit. For finished examples, read [Olexify's plugins](https://github.com/Olexif
 
 For an update, raise `version` in `plugin.json`, commit it, and make a new release with a new zip.
 
+Pictures help people pick it. Add a small `preview.webp` (about 640x400) and one to three screenshots (about
+1280x800) to the repository, made with made-up notes. On the official list, the row's `preview`, `pictures` and
+`about` fields point to them and say in a few lines what is inside; [LIST-RULES.md](LIST-RULES.md) has the details.
+
 Leonote versions after 1.1.2 show it in the store's Community tab, marked "Unchecked", to people who have allowed
 unchecked plugins. GitHub can take a while to list a new topic. In any version, people can also download your files and
 use **Install from a folder**.

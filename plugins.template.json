@@ -10,10 +10,18 @@
       "version": "1.0.0",
       "zip": "https://github.com/your-name/leonote-word-count/releases/download/v1.0.0/word-count-1.0.0.zip",
       "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-      "permissions": ["commands", "panel", "notes.read"],
+      "permissions": [
+        "commands",
+        "panel",
+        "notes.read"
+      ],
       "verified": null,
       "stars": 0,
-      "pictures": ["https://raw.githubusercontent.com/your-name/leonote-word-count/main/screenshot.png"]
+      "pictures": [
+        "https://raw.githubusercontent.com/your-name/leonote-word-count/main/1.webp"
+      ],
+      "preview": "https://raw.githubusercontent.com/your-name/leonote-word-count/main/preview.webp",
+      "about": "Words and characters in the open note.\nReading time.\nUpdates as you type."
     }
   ]
 }

@@ -22,9 +22,15 @@ The row:
 - `sha256` is that file's SHA-256. `id`, `version` and `permissions` match its `plugin.json`.
 - `stars` is the repository's GitHub stars, counted once a day by this repository's own GitHub Action. The list's
   top-level `"updated": "YYYY-MM-DD"` names the day of the last change, and Leonote shows the stars "as of" it.
-- `pictures` (optional) is up to three links to pictures in the repository itself, such as a screenshot:
-  `https://raw.githubusercontent.com/<repo>/...`. Leonote fetches them only when someone clicks "Show pictures" on the
-  card; a link anywhere else is left out.
+- `preview` (optional) is one small picture for the card in the list, about 640x400 and under 30 KB (WebP works well).
+- `pictures` (optional) is up to three larger pictures, such as screenshots, about 1280x800 and under 100 KB each,
+  shown when someone opens the card. Without `preview`, the card uses the first of them.
+- Both are links to files in the repository itself: `https://raw.githubusercontent.com/<repo>/...`; a link anywhere
+  else is left out. Leonote 1.1.2 fetches them only when someone clicks "Show pictures". Later versions show them when
+  the store opens, unless the person turned pictures off in the store's settings. Pictures show only what the plugin
+  does, with made-up notes and no one's private details.
+- `about` (optional) is a few short lines on what is inside, one thing a line, shown as a list when the card is open.
+  It is plain text: no links, no Markdown.
 - `verified` is `null`, or `{ "version": ..., "sha256": ... }`.
   Verified: the list's maintainer read the code of this exact version and file for network use it does not declare, and nothing else. Not a security audit, and no guarantee.
   A new version or file is "Not verified" until read again; while an earlier version of the same plugin was verified,

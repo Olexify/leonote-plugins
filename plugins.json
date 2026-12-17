@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-17",
   "blocked": [],
   "plugins": [
     {
@@ -20,7 +20,12 @@
         "version": "1.0.0",
         "sha256": "7873a698cb39ffce0811d27e5e8d8bd048c8673f87d2ddd032fc9c25694a6c54"
       },
-      "stars": 0
+      "stars": 0,
+      "preview": "https://raw.githubusercontent.com/Olexify/leonote-olexify-plugins/HEAD/writing-stats/preview.webp",
+      "pictures": [
+        "https://raw.githubusercontent.com/Olexify/leonote-olexify-plugins/HEAD/writing-stats/1.webp"
+      ],
+      "about": "Words, notes, reading time and the average length of a note.\nYour longest notes, with their word counts.\nPrivate notes are not counted."
     },
     {
       "id": "tag-cloud",
@@ -40,7 +45,12 @@
         "version": "1.0.0",
         "sha256": "3b6969cd0accbe1eb6438341682c88b18755d293757e0986946fd23300224664"
       },
-      "stars": 0
+      "stars": 0,
+      "preview": "https://raw.githubusercontent.com/Olexify/leonote-olexify-plugins/HEAD/tag-cloud/preview.webp",
+      "pictures": [
+        "https://raw.githubusercontent.com/Olexify/leonote-olexify-plugins/HEAD/tag-cloud/1.webp"
+      ],
+      "about": "The bigger a tag, the more often you use it; the small number says how often.\nCode blocks and headings are not counted.\nReads your notes, writes and sends nothing."
     },
     {
       "id": "quick-capture",
@@ -60,7 +70,12 @@
         "version": "1.0.0",
         "sha256": "3a22e89c631452366f51c271101c18dafb5ac4581a097c32aa873c3dc2aa7c56"
       },
-      "stars": 0
+      "stars": 0,
+      "preview": "https://raw.githubusercontent.com/Olexify/leonote-olexify-plugins/HEAD/quick-capture/preview.webp",
+      "pictures": [
+        "https://raw.githubusercontent.com/Olexify/leonote-olexify-plugins/HEAD/quick-capture/1.webp"
+      ],
+      "about": "Type and press Enter; Shift+Enter makes a new line.\nEach thought is added to the end of your Inbox note with the time.\nIt can add to notes, not read them."
     },
     {
       "id": "link-checker",
@@ -80,7 +95,12 @@
         "version": "1.0.0",
         "sha256": "d15e232e68b2e77e8fcb9494d6caba29e25332f1a302d1742a42e898d199f9fa"
       },
-      "stars": 0
+      "stars": 0,
+      "preview": "https://raw.githubusercontent.com/Olexify/leonote-olexify-plugins/HEAD/link-checker/preview.webp",
+      "pictures": [
+        "https://raw.githubusercontent.com/Olexify/leonote-olexify-plugins/HEAD/link-checker/1.webp"
+      ],
+      "about": "Links that lead nowhere, with the note each one is in.\nNotes that no other note links to.\nOne click checks again."
     },
     {
       "id": "open-checkboxes",
@@ -100,7 +120,12 @@
         "version": "1.0.0",
         "sha256": "4cccf17b0a7ab0e4b2e8db746c71bb5f7e83281682bc4b6b7a88e19cc87af0bf"
       },
-      "stars": 0
+      "stars": 0,
+      "preview": "https://raw.githubusercontent.com/Olexify/leonote-olexify-plugins/HEAD/open-checkboxes/preview.webp",
+      "pictures": [
+        "https://raw.githubusercontent.com/Olexify/leonote-olexify-plugins/HEAD/open-checkboxes/1.webp"
+      ],
+      "about": "Every unticked checkbox, grouped by note.\nA filter box for long lists.\nReads your notes; ticking stays in the note itself."
     },
     {
       "id": "recent-notes",
@@ -120,7 +145,12 @@
         "version": "1.0.0",
         "sha256": "536d3118ec18d021c57cd45a9d34ad9eb767b862487031562e1ed96defefa813"
       },
-      "stars": 0
+      "stars": 0,
+      "preview": "https://raw.githubusercontent.com/Olexify/leonote-olexify-plugins/HEAD/recent-notes/preview.webp",
+      "pictures": [
+        "https://raw.githubusercontent.com/Olexify/leonote-olexify-plugins/HEAD/recent-notes/1.webp"
+      ],
+      "about": "Today, this week and this month, each in its own list.\nThe time or the day of the last change beside every note."
     }
   ],
   "themes": [
